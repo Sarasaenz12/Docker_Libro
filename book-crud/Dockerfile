@@ -20,4 +20,5 @@ COPY --from=build /app/build/libs/*.jar app.jar
 EXPOSE 8080
 
 # Ejecutar
+
 ENTRYPOINT ["java", "-jar", "app.jar"]
